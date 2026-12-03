@@ -1,0 +1,166 @@
+<main>
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <p class="eyebrow">BIENVENIDO A NINTENDO STORE</p>
+            <h1>La diversión comienza aquí.</h1>
+            <p>
+                Descubre consolas Nintendo clásicas y modernas
+                en un solo lugar.
+            </p>
+            <a href="#consolas" class="hero-button">Ver consolas</a>
+        </div>
+
+        <div class="hero-console">
+            <div class="console-shape">
+                <span>NINTENDO</span>
+                <strong>SWITCH</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="catalog section-wrap" id="consolas">
+        <div class="section-heading">
+            <p class="eyebrow">NUESTRO CATÁLOGO</p>
+            <h2>Encuentra tu consola</h2>
+            <p>Explora diferentes generaciones de Nintendo.</p>
+        </div>
+
+        <div class="search-area">
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Buscar una consola..."
+            >
+        </div>
+
+        <div class="product-grid" id="product-grid">
+
+            <article class="product-card" data-name="Nintendo Switch 2">
+                <div class="product-art art-switch-2">
+                    <span>SWITCH 2</span>
+                </div>
+                <div class="product-info">
+                    <h3>Nintendo Switch 2</h3>
+                    <p class="product-price">$13,499 MXN</p>
+                    <button class="add-button" data-price="13499">
+                        Agregar al carrito
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Nintendo Switch OLED">
+                <div class="product-art art-oled">
+                    <span>SWITCH OLED</span>
+                </div>
+                <div class="product-info">
+                    <h3>Nintendo Switch OLED</h3>
+                    <p class="product-price">$6,499 MXN</p>
+                    <button class="add-button" data-price="6499">
+                        Agregar al carrito
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Nintendo Switch Lite">
+                <div class="product-art art-lite">
+                    <span>SWITCH LITE</span>
+                </div>
+                <div class="product-info">
+                    <h3>Nintendo Switch Lite</h3>
+                    <p class="product-price">$3,499 MXN</p>
+                    <button class="add-button" data-price="3499">
+                        Agregar al carrito
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Nintendo Switch">
+                <div class="product-art art-switch">
+                    <span>SWITCH</span>
+                </div>
+                <div class="product-info">
+                    <h3>Nintendo Switch</h3>
+                    <p class="product-price">$4,999 MXN</p>
+                    <button class="add-button" data-price="4999">
+                        Agregar al carrito
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="New Nintendo 3DS XL">
+                <div class="product-art art-3ds-xl">
+                    <span>NEW 3DS XL</span>
+                </div>
+                <div class="product-info">
+                    <h3>New Nintendo 3DS XL</h3>
+                    <p class="product-price">$3,499 MXN</p>
+                    <button class="add-button" data-price="3499">
+                        Agregar al carrito
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Nintendo 3DS">
+                <div class="product-art art-3ds">
+                    <span>NINTENDO 3DS</span>
+                </div>
+                <div class="product-info">
+                    <h3>Nintendo 3DS</h3>
+                    <p class="product-price">$2,499 MXN</p>
+                    <button class="add-button" data-price="2499">
+                        Agregar al carrito
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Nintendo 2DS">
+                <div class="product-art art-2ds">
+                    <span>NINTENDO 2DS</span>
+                </div>
+                <div class="product-info">
+                    <h3>Nintendo 2DS</h3>
+                    <p class="product-price">$1,799 MXN</p>
+                    <button class="add-button" data-price="1799">
+                        Agregar al carrito
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Nintendo Wii">
+                <div class="product-art art-wii">
+                    <span>NINTENDO WII</span>
+                </div>
+                <div class="product-info">
+                    <h3>Nintendo Wii</h3>
+                    <p class="product-price">$1,499 MXN</p>
+                    <button class="add-button" data-price="1499">
+                        Agregar al carrito
+                    </button>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="empty-search" class="empty-message" hidden>
+            No se encontraron consolas.
+        </p>
+    </section>
+
+    <section class="cart-section section-wrap" id="carrito">
+        <div class="section-heading">
+            <p class="eyebrow">TU COMPRA</p>
+            <h2>Carrito de compras</h2>
+        </div>
+
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart">Tu carrito está vacío.</p>
+        </div>
+
+        <div class="cart-summary">
+            <h3>Total: <span id="cart-total">$0 MXN</span></h3>
+            <button id="clear-cart" class="clear-button">
+                Vaciar carrito
+            </button>
+        </div>
+    </section>
+</main>
