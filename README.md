@@ -1,6 +1,5 @@
 # Nintendo Store
 
-Repositorio público con los archivos fuente separados del proyecto Nintendo Store. No es una publicación del sitio web.
 
 ## Estructura
 
